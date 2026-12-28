@@ -40,7 +40,7 @@ jobs:
     runs-on: ${{ matrix.os }}
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       # The documented runtime prerequisite: native codegen shells out to clang.
       # Linux runners carry system LLVM already.
       - name: Install LLVM runtime (macOS)

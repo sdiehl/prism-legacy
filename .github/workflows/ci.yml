@@ -680,7 +680,7 @@ jobs:
       # This job now builds the native binary as well as the wasm one, so it wants
       # the shared compilation cache the other compiling jobs use.
       - name: sccache
-        uses: mozilla-actions/sccache-action@v0.0.10
+        uses: mozilla-actions/sccache-action@v0.0.11
 
       # The viewer page reads a generated artifact (`prism index`), so the native
       # binary is needed here, and with it LLVM. The other compiling jobs use the
